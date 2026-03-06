@@ -1,0 +1,4 @@
+git config --global user.name
+brunoocesar
+git config --global user.email
+bcabs1@aluno.ifal.edu.br
